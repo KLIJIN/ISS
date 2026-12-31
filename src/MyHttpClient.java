@@ -20,7 +20,7 @@ public class MyHttpClient {
 
             System.out.println("Код: " + code);
 
-            if (code == 200) {  // сначала код, потом тело
+            if (code == 200) {
                 System.out.println(body);
             } else {
                 System.out.println("Сервер ответил кодом " + code + ": " + body);
